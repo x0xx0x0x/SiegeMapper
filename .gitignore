@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# SiegeMapper Data
+data/siege_mapper.db
+data/siege_mapper.log
+scans/
+
+# Streamlit
+.streamlit/
